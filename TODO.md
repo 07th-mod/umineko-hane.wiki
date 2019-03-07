@@ -11,8 +11,8 @@
 - Most should be able to be copied question arcs, except Black Battler
 
 ## Black Battler
-- BBatler sprites
-- BBatler character portraits
+- Someone needs to make high-res Black Batler sprites
+- Someone needs to make Black Batler character portraits
 
 ## Known bugs
 - Currently, if you toggle sprites while in game, sometimes a sprite will become stuck on the screen. If we use the raw image paths (like in the question arcs), this won't happen. Could also work around by only allowing toggle character types on the main menu or something similar.
